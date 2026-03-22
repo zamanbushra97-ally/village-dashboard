@@ -1,0 +1,787 @@
+{
+  "meta": {
+    "village": "Nongwah Mawlein",
+    "district": "Ri Bhoi",
+    "state": "Meghalaya",
+    "financialYear": "2025-26",
+    "lastSynced": "2026-03-20T18:30:00+05:30",
+    "households": 312,
+    "population": 1428
+  },
+  "sectors": [
+    {
+      "id": "employment",
+      "name": "Employment & Livelihoods",
+      "description": "Economic stability, rural employment, and women’s empowerment.",
+      "schemes": [
+        {
+          "id": "mgnrega",
+          "name": "MGNREGA (Mahatma Gandhi National Rural Employment Guarantee Act)",
+          "shortName": "MGNREGA",
+          "score": 83,
+          "reportParameters": [
+            {
+              "id": "mgnrega-works",
+              "dimension": "Works Completed",
+              "whatItMeasures": "How many approved works in our village are actually finished with geo-tagged pictures?",
+              "score": 18,
+              "maxScore": 20
+            },
+            {
+              "id": "mgnrega-days",
+              "dimension": "Days of Work Given",
+              "whatItMeasures": "How many days of paid work did villagers get this year?",
+              "score": 18,
+              "maxScore": 20
+            },
+            {
+              "id": "mgnrega-clean",
+              "dimension": "Cleanliness of Work Sites",
+              "whatItMeasures": "Do the MGNREGA sites look clean, well-kept, and properly signposted?",
+              "score": 3,
+              "maxScore": 5
+            },
+            {
+              "id": "mgnrega-wages",
+              "dimension": "Wages Paid on Time",
+              "whatItMeasures": "Did workers get their full wages on time – within 15 days?",
+              "score": 9,
+              "maxScore": 10
+            },
+            {
+              "id": "mgnrega-benefit",
+              "dimension": "Benefit to Village",
+              "whatItMeasures": "Has MGNREGA work actually made life better in our village?",
+              "score": 8,
+              "maxScore": 10
+            },
+            {
+              "id": "mgnrega-quality",
+              "dimension": "Quality of Assets Built",
+              "whatItMeasures": "Are the roads, ponds, and walls built under MGNREGA still in good condition?",
+              "score": 12,
+              "maxScore": 15
+            },
+            {
+              "id": "mgnrega-complaints",
+              "dimension": "Complaints Resolved",
+              "whatItMeasures": "When workers complained, was the problem solved quickly?",
+              "score": 4,
+              "maxScore": 5
+            },
+            {
+              "id": "mgnrega-records",
+              "dimension": "Records & Openness",
+              "whatItMeasures": "Are job cards updated? Can anyone check the records openly?",
+              "score": 8,
+              "maxScore": 10
+            },
+            {
+              "id": "mgnrega-linked",
+              "dimension": "Linked with Other Schemes",
+              "whatItMeasures": "Did MGNREGA work connect with housing, water, or toilet schemes?",
+              "score": 3,
+              "maxScore": 5
+            }
+          ],
+          "dataSources": [
+            {
+              "label": "MGNREGA MIS — Gram Panchayat module",
+              "url": "https://nrega.nic.in/"
+            },
+            {
+              "label": "Geo-tagged photo audit trail (GP dashboard)",
+              "url": "https://nrega.nic.in/netnrega/mgnrega_new.aspx"
+            }
+          ]
+        },
+        {
+          "id": "nrlm",
+          "name": "NRLM (National Rural Livelihoods Mission)",
+          "shortName": "NRLM",
+          "score": 74,
+          "reportParameters": [
+            {
+              "id": "nrlm-shg",
+              "dimension": "SHG Strength & Meetings",
+              "whatItMeasures": "Are self-help groups active, meeting regularly, and maintaining books of accounts?",
+              "score": 14,
+              "maxScore": 20
+            },
+            {
+              "id": "nrlm-skill",
+              "dimension": "Livelihood Training & Skilling",
+              "whatItMeasures": "Have members received relevant training for enterprise and local livelihoods?",
+              "score": 14,
+              "maxScore": 20
+            },
+            {
+              "id": "nrlm-savings",
+              "dimension": "Internal Savings Discipline",
+              "whatItMeasures": "Is internal lending and thrift activity happening as per norms?",
+              "score": 4,
+              "maxScore": 5
+            },
+            {
+              "id": "nrlm-cif",
+              "dimension": "Community Investment Fund Use",
+              "whatItMeasures": "How effectively is CIF used for group-level investments and enterprises?",
+              "score": 8,
+              "maxScore": 10
+            },
+            {
+              "id": "nrlm-rf",
+              "dimension": "Revolving Fund Utilization",
+              "whatItMeasures": "Is the revolving fund accessed and repaid in a timely manner?",
+              "score": 8,
+              "maxScore": 10
+            },
+            {
+              "id": "nrlm-market",
+              "dimension": "Convergence & Market Linkages",
+              "whatItMeasures": "Are products and services linked to markets, fairs, or government programmes?",
+              "score": 11,
+              "maxScore": 15
+            },
+            {
+              "id": "nrlm-grievance",
+              "dimension": "Grievance Resolution",
+              "whatItMeasures": "Are SHG or federation complaints tracked and closed within reasonable time?",
+              "score": 3,
+              "maxScore": 5
+            },
+            {
+              "id": "nrlm-records",
+              "dimension": "Records Transparency & MIS",
+              "whatItMeasures": "Are group registers and MIS entries complete, verifiable, and open to members?",
+              "score": 7,
+              "maxScore": 10
+            },
+            {
+              "id": "nrlm-linked",
+              "dimension": "Linked with Other Schemes",
+              "whatItMeasures": "Has NRLM converged with MGNREGA, SBM-G, or bank-linkage programmes in the village?",
+              "score": 5,
+              "maxScore": 5
+            }
+          ],
+          "dataSources": [
+            {
+              "label": "LokOS / NRLM MIS",
+              "url": "https://nrlm.gov.in/"
+            },
+            {
+              "label": "SHG grading — State Rural Livelihood Mission",
+              "url": "https://nrlm.gov.in/shg-report.php"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "infrastructure",
+      "name": "Infrastructure & Housing",
+      "description": "Quality of living standards and basic utility access.",
+      "schemes": [
+        {
+          "id": "pmayg",
+          "name": "PMAY-G (Pradhan Mantri Awas Yojana – Gramin)",
+          "shortName": "PMAY-G",
+          "score": 81,
+          "reportParameters": [
+            {
+              "id": "pmayg-sanction",
+              "dimension": "Sanction & First Installment",
+              "whatItMeasures": "Were beneficiaries sanctioned and first installment released without undue delay?",
+              "score": 14,
+              "maxScore": 20
+            },
+            {
+              "id": "pmayg-velocity",
+              "dimension": "Construction Velocity",
+              "whatItMeasures": "Were houses completed within one year of the first installment where applicable?",
+              "score": 15,
+              "maxScore": 20
+            },
+            {
+              "id": "pmayg-inspection",
+              "dimension": "Field Inspections",
+              "whatItMeasures": "Were mandatory inspections and photographs completed as per AwaasSoft norms?",
+              "score": 4,
+              "maxScore": 5
+            },
+            {
+              "id": "pmayg-quality",
+              "dimension": "Structural Quality",
+              "whatItMeasures": "Does construction meet prescribed standards and plinth/roof milestones?",
+              "score": 9,
+              "maxScore": 10
+            },
+            {
+              "id": "pmayg-beneficiary",
+              "dimension": "Beneficiary Satisfaction",
+              "whatItMeasures": "Do families report safe, adequate shelter compared to previous housing?",
+              "score": 9,
+              "maxScore": 10
+            },
+            {
+              "id": "pmayg-convergence",
+              "dimension": "Convergence (MGNREGA / SBM)",
+              "whatItMeasures": "Is PMAY-G linked with wage support, toilets, or soak pits where relevant?",
+              "score": 12,
+              "maxScore": 15
+            },
+            {
+              "id": "pmayg-grievance",
+              "dimension": "Complaints Resolved",
+              "whatItMeasures": "Were housing-related grievances registered and resolved in a timely manner?",
+              "score": 4,
+              "maxScore": 5
+            },
+            {
+              "id": "pmayg-records",
+              "dimension": "Records & Openness",
+              "whatItMeasures": "Are beneficiary lists and unit status visible and updated in AwaasSoft?",
+              "score": 9,
+              "maxScore": 10
+            },
+            {
+              "id": "pmayg-linked",
+              "dimension": "Linked with Other Schemes",
+              "whatItMeasures": "Has housing work connected with drinking water, electricity, or sanitation programmes?",
+              "score": 5,
+              "maxScore": 5
+            }
+          ],
+          "dataSources": [
+            {
+              "label": "AwaasSoft — PMAY-G MIS",
+              "url": "https://awaassoft.nic.in/"
+            },
+            {
+              "label": "PMAY-G — National portal",
+              "url": "https://pmayg.nic.in/"
+            }
+          ]
+        },
+        {
+          "id": "jjm",
+          "name": "JJM (Jal Jeevan Mission)",
+          "shortName": "JJM",
+          "score": 88,
+          "reportParameters": [
+            {
+              "id": "jjm-fhtc",
+              "dimension": "FHTC Saturation",
+              "whatItMeasures": "What share of households has a functional household tap connection with regular supply?",
+              "score": 16,
+              "maxScore": 20
+            },
+            {
+              "id": "jjm-hours",
+              "dimension": "Hours & Quantity of Supply",
+              "whatItMeasures": "Are daily supply hours and litres per capita meeting prescribed service levels?",
+              "score": 16,
+              "maxScore": 20
+            },
+            {
+              "id": "jjm-vwsc",
+              "dimension": "VWSC Functioning",
+              "whatItMeasures": "Is the Village Water & Sanitation Committee active with regular meetings?",
+              "score": 4,
+              "maxScore": 5
+            },
+            {
+              "id": "jjm-quality",
+              "dimension": "Water Quality Testing",
+              "whatItMeasures": "Are chemical and bacteriological tests done on schedule and acted upon?",
+              "score": 10,
+              "maxScore": 10
+            },
+            {
+              "id": "jjm-greywater",
+              "dimension": "Greywater & Soakage",
+              "whatItMeasures": "Are greywater and drainage arrangements protecting springs and sources?",
+              "score": 10,
+              "maxScore": 10
+            },
+            {
+              "id": "jjm-assets",
+              "dimension": "Asset Sustainability",
+              "whatItMeasures": "Are storage, pipelines, and tap stands in good repair with low leakage?",
+              "score": 14,
+              "maxScore": 15
+            },
+            {
+              "id": "jjm-grievance",
+              "dimension": "Complaints Resolved",
+              "whatItMeasures": "Are water complaints (quality, timing, billing) closed within agreed timelines?",
+              "score": 5,
+              "maxScore": 5
+            },
+            {
+              "id": "jjm-records",
+              "dimension": "Records & Openness",
+              "whatItMeasures": "Are JJM registers, water testing logs, and VWSC minutes accessible to the public?",
+              "score": 8,
+              "maxScore": 10
+            },
+            {
+              "id": "jjm-linked",
+              "dimension": "Linked with Other Schemes",
+              "whatItMeasures": "Is JJM coordinated with SBM-G, schools, anganwadis, and PMAY-G in the village?",
+              "score": 5,
+              "maxScore": 5
+            }
+          ],
+          "dataSources": [
+            {
+              "label": "JJM — IMIS",
+              "url": "https://ejalshakti.gov.in/jjmreport/JJMIndia.aspx"
+            },
+            {
+              "label": "Water quality monitoring",
+              "url": "https://ejalshakti.gov.in/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "Health & Social Protection",
+      "description": "Social safety nets, health security, and identity verification.",
+      "schemes": [
+        {
+          "id": "pmjay",
+          "name": "Ayushman Bharat (PM-JAY)",
+          "shortName": "PM-JAY",
+          "score": 79,
+          "reportParameters": [
+            {
+              "id": "pmjay-card",
+              "dimension": "E-Card Saturation",
+              "whatItMeasures": "What share of eligible families has been issued a PM-JAY e-card?",
+              "score": 16,
+              "maxScore": 20
+            },
+            {
+              "id": "pmjay-awareness",
+              "dimension": "Awareness & Counselling",
+              "whatItMeasures": "Do households know entitlements and how to use empanelled hospitals?",
+              "score": 15,
+              "maxScore": 20
+            },
+            {
+              "id": "pmjay-asha",
+              "dimension": "ASHA Facilitation",
+              "whatItMeasures": "Is frontline support available for registration and hospital guidance?",
+              "score": 5,
+              "maxScore": 5
+            },
+            {
+              "id": "pmjay-claims",
+              "dimension": "Claims & Hospitalization",
+              "whatItMeasures": "Are claims filed and hospitalizations tracked without major rejections?",
+              "score": 8,
+              "maxScore": 10
+            },
+            {
+              "id": "pmjay-fraud",
+              "dimension": "Fraud Prevention & Audit",
+              "whatItMeasures": "Are cards de-duplicated and suspicious claims flagged early?",
+              "score": 8,
+              "maxScore": 10
+            },
+            {
+              "id": "pmjay-packages",
+              "dimension": "Package Uptake",
+              "whatItMeasures": "Is uptake spread across priority procedures relevant to village morbidity?",
+              "score": 11,
+              "maxScore": 15
+            },
+            {
+              "id": "pmjay-grievance",
+              "dimension": "Complaints Resolved",
+              "whatItMeasures": "Are beneficiary grievances on denial of care or billing resolved quickly?",
+              "score": 5,
+              "maxScore": 5
+            },
+            {
+              "id": "pmjay-records",
+              "dimension": "Records & Openness",
+              "whatItMeasures": "Are beneficiary lists and claim status visible through helpline or portal?",
+              "score": 6,
+              "maxScore": 10
+            },
+            {
+              "id": "pmjay-linked",
+              "dimension": "Linked with Other Schemes",
+              "whatItMeasures": "Is PM-JAY linked with wellness camps, immunization, or maternal health outreach?",
+              "score": 5,
+              "maxScore": 5
+            }
+          ],
+          "dataSources": [
+            {
+              "label": "PM-JAY — Beneficiary portal",
+              "url": "https://pmjay.gov.in/"
+            },
+            {
+              "label": "State Health Agency dashboard",
+              "url": "https://pmjay.gov.in/"
+            }
+          ]
+        },
+        {
+          "id": "pds",
+          "name": "PDS (Public Distribution System)",
+          "shortName": "PDS",
+          "score": 91,
+          "reportParameters": [
+            {
+              "id": "pds-distribution",
+              "dimension": "Distribution Efficiency",
+              "whatItMeasures": "What share of planned monthly ration was distributed on time to entitled families?",
+              "score": 17,
+              "maxScore": 20
+            },
+            {
+              "id": "pds-portability",
+              "dimension": "Portability & Inclusion",
+              "whatItMeasures": "Are eligible migrants and vulnerable households able to draw rations without exclusion errors?",
+              "score": 17,
+              "maxScore": 20
+            },
+            {
+              "id": "pds-epos",
+              "dimension": "ePOS Reliability",
+              "whatItMeasures": "Are ePOS devices online and transactions authenticated without frequent failures?",
+              "score": 5,
+              "maxScore": 5
+            },
+            {
+              "id": "pds-weigh",
+              "dimension": "e-Weighing & Quantity",
+              "whatItMeasures": "Are weights fair and tamper alerts addressed at the fair price shop?",
+              "score": 10,
+              "maxScore": 10
+            },
+            {
+              "id": "pds-stock",
+              "dimension": "Stock & Ledger Integrity",
+              "whatItMeasures": "Do physical stock, registers, and portal records reconcile regularly?",
+              "score": 10,
+              "maxScore": 10
+            },
+            {
+              "id": "pds-nutrition",
+              "dimension": "Fortified / Special Commodities",
+              "whatItMeasures": "Are fortified grains or special rations distributed as per state norms?",
+              "score": 14,
+              "maxScore": 15
+            },
+            {
+              "id": "pds-grievance",
+              "dimension": "Complaints Resolved",
+              "whatItMeasures": "Are FPS-level complaints on denial or quality closed within timelines?",
+              "score": 5,
+              "maxScore": 5
+            },
+            {
+              "id": "pds-records",
+              "dimension": "Records & Openness",
+              "whatItMeasures": "Are entitlement lists, transactions, and grievance status visible to citizens?",
+              "score": 9,
+              "maxScore": 10
+            },
+            {
+              "id": "pds-linked",
+              "dimension": "Linked with Other Schemes",
+              "whatItMeasures": "Is PDS data aligned with Aadhaar seeding, maternity benefit, or school meals?",
+              "score": 4,
+              "maxScore": 5
+            }
+          ],
+          "dataSources": [
+            {
+              "label": "ePDS / IM-PDS transparency portal",
+              "url": "https://pds.nic.in/"
+            },
+            {
+              "label": "NFSA — Monitoring",
+              "url": "https://nfsa.gov.in/"
+            }
+          ]
+        },
+        {
+          "id": "aadhaar",
+          "name": "Aadhaar & Digital Identity",
+          "shortName": "Aadhaar / DBT",
+          "score": 83,
+          "reportParameters": [
+            {
+              "id": "aadhaar-coverage",
+              "dimension": "Aadhaar Saturation",
+              "whatItMeasures": "What share of residents has Aadhaar enrollment with updated demographic details?",
+              "score": 16,
+              "maxScore": 20
+            },
+            {
+              "id": "aadhaar-children",
+              "dimension": "Child & School Enrollment",
+              "whatItMeasures": "Are school-age children enrolled and linked for scholarship and mid-day meal?",
+              "score": 16,
+              "maxScore": 20
+            },
+            {
+              "id": "aadhaar-auth",
+              "dimension": "Authentication Success",
+              "whatItMeasures": "Do authentication failures at service points remain low and get retried?",
+              "score": 4,
+              "maxScore": 5
+            },
+            {
+              "id": "aadhaar-bank",
+              "dimension": "Bank Account Seeding",
+              "whatItMeasures": "Are bank accounts seeded for DBT with minimal name or number mismatches?",
+              "score": 9,
+              "maxScore": 10
+            },
+            {
+              "id": "aadhaar-ration",
+              "dimension": "Ration Card Seeding",
+              "whatItMeasures": "Are ration cards seeded for PDS portability and de-duplication?",
+              "score": 9,
+              "maxScore": 10
+            },
+            {
+              "id": "aadhaar-schemes",
+              "dimension": "Scheme Mapping Accuracy",
+              "whatItMeasures": "Are scheme beneficiaries mapped correctly to avoid payment delays or rejects?",
+              "score": 11,
+              "maxScore": 15
+            },
+            {
+              "id": "aadhaar-grievance",
+              "dimension": "Complaints Resolved",
+              "whatItMeasures": "Are UID update, seeding, and de-duplication grievances resolved quickly?",
+              "score": 5,
+              "maxScore": 5
+            },
+            {
+              "id": "aadhaar-records",
+              "dimension": "Records & Openness",
+              "whatItMeasures": "Are residents able to verify seeding status and update mobile through fair process?",
+              "score": 8,
+              "maxScore": 10
+            },
+            {
+              "id": "aadhaar-linked",
+              "dimension": "Linked with Other Schemes",
+              "whatItMeasures": "Is Aadhaar linkage supporting PM-KISAN, pensions, and scholarships without exclusion?",
+              "score": 5,
+              "maxScore": 5
+            }
+          ],
+          "dataSources": [
+            {
+              "label": "UIDAI — Resident services",
+              "url": "https://uidai.gov.in/"
+            },
+            {
+              "label": "PFMS / DBT Bharat",
+              "url": "https://dbtbharat.gov.in/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sanitation",
+      "name": "Sanitation & Environment",
+      "description": "Public health, waste management, and environmental stewardship.",
+      "schemes": [
+        {
+          "id": "sbmg",
+          "name": "SBM-G (Swachh Bharat Mission – Gramin)",
+          "shortName": "SBM-G",
+          "score": 77,
+          "reportParameters": [
+            {
+              "id": "sbm-odf",
+              "dimension": "ODF Plus Sustainability",
+              "whatItMeasures": "Is open defecation avoided and toilet usage monitored in the village?",
+              "score": 15,
+              "maxScore": 20
+            },
+            {
+              "id": "sbm-solid",
+              "dimension": "Solid Waste Management",
+              "whatItMeasures": "Are segregated collection, composting, or safe disposal working on the ground?",
+              "score": 15,
+              "maxScore": 20
+            },
+            {
+              "id": "sbm-liquid",
+              "dimension": "Liquid Waste & Greywater",
+              "whatItMeasures": "Are soak pits, leach pits, or drains preventing stagnant wastewater?",
+              "score": 4,
+              "maxScore": 5
+            },
+            {
+              "id": "sbm-plastic",
+              "dimension": "Plastic Reduction",
+              "whatItMeasures": "Is single-use plastic declining and collection or MRF points functional?",
+              "score": 8,
+              "maxScore": 10
+            },
+            {
+              "id": "sbm-behaviour",
+              "dimension": "Behaviour Change",
+              "whatItMeasures": "Are IEC activities and school campaigns sustaining hygiene behaviour?",
+              "score": 8,
+              "maxScore": 10
+            },
+            {
+              "id": "sbm-gobardhan",
+              "dimension": "GOBARdhan & Compost",
+              "whatItMeasures": "Is organic waste converted safely (compost / biogas) where planned?",
+              "score": 11,
+              "maxScore": 15
+            },
+            {
+              "id": "sbm-grievance",
+              "dimension": "Complaints Resolved",
+              "whatItMeasures": "Are sanitation complaints on toilets or waste cleared within timelines?",
+              "score": 4,
+              "maxScore": 5
+            },
+            {
+              "id": "sbm-records",
+              "dimension": "Records & Openness",
+              "whatItMeasures": "Are ODF+ progress and waste metrics visible in MIS and community meetings?",
+              "score": 8,
+              "maxScore": 10
+            },
+            {
+              "id": "sbm-linked",
+              "dimension": "Linked with Other Schemes",
+              "whatItMeasures": "Is SBM-G linked with JJM, schools, PMAY-G, and MGNREGA for convergence works?",
+              "score": 4,
+              "maxScore": 5
+            }
+          ],
+          "dataSources": [
+            {
+              "label": "SBM-G — IMIS & ODF Plus portal",
+              "url": "https://sbm.gov.in/"
+            },
+            {
+              "label": "GOBARdhan — Dashboard",
+              "url": "https://sbm.gov.in/sbm_gobardhan.aspx"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vitality": {
+    "social": 8,
+    "cultural": 7,
+    "environmental": 9,
+    "innovation": 6,
+    "totalOutOf40": 30,
+    "radar": [
+      {
+        "id": "env",
+        "shortLabel": "Environment",
+        "label": "Environmental sustainability (e.g. jhum cessation)",
+        "score": 82,
+        "maxScore": 100
+      },
+      {
+        "id": "edu",
+        "shortLabel": "Education",
+        "label": "Education (school attendance)",
+        "score": 76,
+        "maxScore": 100
+      },
+      {
+        "id": "inclusion",
+        "shortLabel": "Inclusion",
+        "label": "Social inclusion (arts & sports participation)",
+        "score": 71,
+        "maxScore": 100
+      }
+    ]
+  },
+  "leaderboard": [
+    {
+      "id": "lb1",
+      "name": "Shri Banlang Mawlong",
+      "category": "BEST PMAY-G HOUSE",
+      "detail": "Completed high-quality 2BHK house in 8 months with solar panel installation.",
+      "badgeTone": "purple",
+      "updatedAt": "2026-03-20T14:00:00+05:30"
+    },
+    {
+      "id": "lb2",
+      "name": "Smt. Darina Lyngdoh",
+      "category": "CLEANEST HOUSEHOLD",
+      "detail": "Zero-waste household for 6 consecutive months, model composting unit.",
+      "badgeTone": "teal",
+      "updatedAt": "2026-03-21T09:30:00+05:30"
+    },
+    {
+      "id": "lb3",
+      "name": "Kumari Baiaiphlin Kharkongor",
+      "category": "YOUNG CHANGEMAKER",
+      "detail": "Led digital literacy camp for 45 senior citizens, founded village WhatsApp helpdesk.",
+      "badgeTone": "blue",
+      "updatedAt": "2026-03-19T16:45:00+05:30"
+    },
+    {
+      "id": "lb4",
+      "name": "Smt. Melari Marbaniang",
+      "category": "BEST ASHA WORKER",
+      "detail": "100% institutional deliveries, zero IMR for FY 2025-26, TB-free zone initiative.",
+      "badgeTone": "rose",
+      "updatedAt": "2026-03-18T11:20:00+05:30"
+    },
+    {
+      "id": "lb5",
+      "name": "Nongwah Ri Kynthei SHG",
+      "category": "BEST SHG",
+      "detail": "₹2.8L profit from organic vegetable enterprise, 3 national awards.",
+      "badgeTone": "amber",
+      "updatedAt": "2026-03-17T10:00:00+05:30"
+    }
+  ],
+  "grievances": [
+    {
+      "id": "g1",
+      "scheme": "MGNREGA",
+      "open": 4,
+      "resolved": 28,
+      "lastUpdated": "2026-03-22T08:40:00+05:30",
+      "highlight": "2 wage delay cases escalated to block office"
+    },
+    {
+      "id": "g2",
+      "scheme": "PDS",
+      "open": 1,
+      "resolved": 15,
+      "lastUpdated": "2026-03-21T19:10:00+05:30",
+      "highlight": "ePOS sync restored at FPS-03"
+    },
+    {
+      "id": "g3",
+      "scheme": "MGNREGA",
+      "open": 2,
+      "resolved": 30,
+      "lastUpdated": "2026-03-20T10:05:00+05:30",
+      "highlight": "Material transport dispute closed after joint inspection"
+    }
+  ]
+}

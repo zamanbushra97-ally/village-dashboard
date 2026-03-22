@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'IBM Plex Sans', 'Source Sans 3', system-ui, sans-serif;
+  --color-gov-navy: #0c2340;
+  --color-gov-slate: #1e3a5f;
+  --color-gov-muted: #5c6b7a;
+  --color-gov-border: #d4dce6;
+  --color-gov-bg: #f4f7fb;
+  --color-gov-card: #ffffff;
+  --color-status-green: #0d7c3a;
+  --color-status-green-bg: #e8f5ec;
+  --color-status-yellow: #b8860b;
+  --color-status-yellow-bg: #fff8e6;
+  --color-status-red: #c41e3a;
+  --color-status-red-bg: #fdecef;
+  --color-grade-gold: #b8860b;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    overflow-x: hidden;
+  }
+  body {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 15px;
+    line-height: 1.45;
+    color: var(--color-gov-muted);
+    background: var(--color-gov-bg);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  #root {
+    width: 100%;
+    max-width: none;
+    min-height: 100svh;
+    margin: 0;
+    text-align: left;
+  }
+}
+
+@keyframes grievance-ticker {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+.animate-ticker {
+  animation: grievance-ticker 22s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ticker {
+    animation: none;
+  }
+}
